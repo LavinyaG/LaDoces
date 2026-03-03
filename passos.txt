@@ -1,0 +1,23 @@
+-- Criar um projeto MVC
+-- No terminal (ctrl + ') digite:
+dotnet new mvc -o LaDoces
+
+-- Acessar a pasta do projeto  
+cd LaDoces
+
+-- Executar projeto 
+dotnet watch run 
+
+-- Para o projeto 
+-- No terminal precione (Ctrl + C) 
+
+
+-- Instalar os pacotes necessários
+dotnet add package Microsoft.EntityFrameworkCore --version 9.0.13
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 9.0.13
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 9.0.13
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 9.0.13
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 9.0.13
+
+-- Criar a camada de dados 
+
