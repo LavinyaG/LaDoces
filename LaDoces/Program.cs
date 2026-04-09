@@ -1,5 +1,6 @@
 using LaDoces.Data;
 using LaDoces.Models;
+using LaDoces.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
@@ -24,6 +25,7 @@ builder.Services.AddIdentity<Usuario, IdentityRole>(
 .AddDefaultTokenProviders();
 
 builder.Services.AddControllersWithViews();
+builder.Services.AddTransient<IUserService, UserService>();
 
 var app = builder.Build();
 

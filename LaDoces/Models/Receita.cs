@@ -20,7 +20,7 @@ public class Receita
 
     [StringLength(1000)]
     [Display(Name = "Descrição")]
-    public string Descrição { get; set; }
+    public string Descricao { get; set; }
 
     [StringLength(30)]
     [Display(Name = "Tempo de Preparo")]
